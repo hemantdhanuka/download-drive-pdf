@@ -1,0 +1,9 @@
+target/
+*.pdf
+*.class
+.idea/
+*.iml
+.DS_Store
+temp_pages/
+pdfs/
+
